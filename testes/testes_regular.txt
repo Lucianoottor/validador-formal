@@ -1,0 +1,6 @@
+login auth request logout
+login auth request request logout
+login auth request request request logout
+login logout auth
+login auth logout
+request logout
